@@ -63,10 +63,10 @@
 - 450 g extra lean ground beef
 - A couple of potatoes
 - Taco Bell sauce + garlic aioli with every meal except the eggs
-- Estimate (2026-11-07): ~2,000 kcal and ~210 g protein before aioli.
+- Estimate (2026-11-07): ~2,000 kcal and ~210 g protein before aioli; ~2,300 kcal with aioli, assuming 2 non-egg meals (chicken, beef). Assumption, not confirmed.
 - Amounts are daily totals (confirmed 2026-11-07). How they split into meals not recorded.
 - Bread dropped because it hurt his stomach.
-- Garlic aioli = Nando's PERi-naise Garlic, 46 kcal/tbsp; "Aioli is fine" (2026-11-07). Amount per meal not recorded.
+- Garlic aioli = Nando's PERi-naise Garlic, 46 kcal/tbsp; "Aioli is fine" (2026-11-07). About 3 tbsp per meal ("like a 3 tbsp", 2026-11-07) = ~140 kcal per meal.
 
 ### Earlier routine (2026-10-16, superseded)
 - Twice a day: chicken breast with rice and frozen veggies. Once a day: 2 eggs + 1/3 cup egg whites + 2 slices of bread.
