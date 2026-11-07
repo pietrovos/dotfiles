@@ -16,12 +16,11 @@
 - Chicken breast, rice, frozen veggies, eggs, egg whites.
 - Not specified: which rice, which frozen veggie mix, or how they're cooked.
 
-### Bread from Superstore (probably Promise, gluten-free)
-- "there's also a bread i get from superstore that doesn't hurt my stomach. I dont remember the name tho. It starts with a P" (2026-10-16)
-- "I think its promise yeah" (2026-10-16): probably Promise Gluten Free; not confirmed from the bag. Which loaf and its ingredients not known yet.
-- Open question, not a conclusion: whether regular wheat bread bothers him has not been recorded.
-
 ## Bothers my stomach
+
+### Bread from Superstore (probably Promise, gluten-free), and bread in general
+- Reversed 2026-11-07. Earlier: "there's also a bread i get from superstore that doesn't hurt my stomach... It starts with a P" / "I think its promise yeah" (2026-10-16).
+- Now: dropped bread "because it hurt my stomach regardless" (2026-11-07). Taken to mean bread bothers him even the gluten-free loaf; loaf and ingredients still unknown.
 
 ### Yogurt, including lactose-free
 - "i used to have yogurt in the morning, but it hurts my stomach (even lactose free)" (2026-10-16). Which brands/flavours not recorded.
@@ -48,13 +47,15 @@
 ### Current daily intake (2026-11-07, replaces the 2026-10-16 routine)
 - His words: "0.25kg of chicken breast, with 2.25/4 cups of rice, 187.5g of frozen veggies, 2 eggs, 3/3 cup egg whites (no bread anymore). 450g of ground beef and a couple potatos. Taco bell suace and garlic aoli sauce with all meals except the eggs."
 - 250 g chicken breast
-- Rice: "2.25/4 cups" (read as 2.25 cups; meaning of "/4" not confirmed)
+- Rice: 2.25/4 of 1 cup = about 0.56 cup ("2.25/4 means 2.25/4 of 1 cup")
 - 187.5 g frozen veggies
 - 2 eggs + 1 cup egg whites ("3/3 cup")
 - 450 g ground beef
 - A couple of potatoes
 - Taco Bell sauce + garlic aioli with every meal except the eggs
-- Bread dropped (reason not stated). Not stated: whether these are daily totals or per meal, or how it splits into meals.
+- Amounts are daily totals (confirmed 2026-11-07). How they split into meals not recorded.
+- Bread dropped because it hurt his stomach.
+- Garlic aioli: "Aioli is fine" (2026-11-07). Brand/ingredients unknown.
 
 ### Earlier routine (2026-10-16, superseded)
 - Twice a day: chicken breast with rice and frozen veggies. Once a day: 2 eggs + 1/3 cup egg whites + 2 slices of bread.
@@ -68,10 +69,11 @@ Tolerated (source in brackets):
 - xanthan gum, maltodextrin, mono- and diglycerides [Taco Bell Hot sauce]
 - potassium chloride, sodium benzoate [Taco Bell Hot sauce]
 - chicken breast, rice, frozen veggies, whole eggs, egg whites [staples]
-- ground beef, potatoes, garlic aioli [eaten daily as of 2026-11-07; tolerance not stated explicitly; aioli brand/ingredients unknown]
-- (Superstore bread, probably Promise Gluten Free: ingredients unknown, add from the label)
+- garlic aioli ["Aioli is fine", 2026-11-07; brand/ingredients unknown]
+- ground beef, potatoes [eaten daily as of 2026-11-07; tolerance not stated explicitly]
 
 Bothers:
 - yogurt, including lactose-free (cause unknown: not just lactose)
 - peanut butter
+- bread, including the Superstore gluten-free loaf (probably Promise); reversed from tolerated on 2026-11-07
 - Revolution Nutrition High Whey, Vanilla Cake. Which ingredient is the cause is unknown; suspects to avoid or test one at a time: whey/milk protein (dairy, shared with yogurt), sucralose, stevia, MCT oil.
