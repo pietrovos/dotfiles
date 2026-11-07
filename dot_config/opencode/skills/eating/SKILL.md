@@ -20,6 +20,7 @@ Keep what Pietro has said about food and supplements in `references/foods.md` al
 - When he shares a label photo, transcribe the product name and the full ingredient list. Note anything not readable instead of guessing.
 - Record the date and his own words for each reaction. Keep "fine", "bothered me" and "unsure" separate; one bad day after a meal is not the same as a confirmed trigger, so record what he said, not a conclusion.
 - When he corrects or reverses something, update the entry and note the change.
+- Foods he says he eats regularly count as fine for his stomach unless he says otherwise ("you can assume they're fine for my stomach unless stated otherwise, also continue making this assumption", 2026-11-07). Record them as tolerated and mark them "assumed fine".
 - Keep the file short and organized by section; don't duplicate entries. Keep an ingredient index so tolerance can be checked by ingredient.
 - After changes, sync the original skill directory with chezmoi following chezmoi-tracking. The Claude Code link points to the same directory, so edits need only be made once. Do not commit or push unless requested.
 - Briefly confirm what was saved.

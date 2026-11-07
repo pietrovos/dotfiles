@@ -46,13 +46,14 @@
 
 ### Current daily intake (2026-11-07, replaces the 2026-10-16 routine)
 - His words: "0.25kg of chicken breast, with 2.25/4 cups of rice, 187.5g of frozen veggies, 2 eggs, 3/3 cup egg whites (no bread anymore). 450g of ground beef and a couple potatos. Taco bell suace and garlic aoli sauce with all meals except the eggs."
-- 250 g chicken breast
-- Rice: 2.25/4 of 1 cup = about 0.56 cup ("2.25/4 means 2.25/4 of 1 cup")
+- 250 g chicken breast (weighed raw)
+- Rice (measured dry): 2.25/4 of 1 cup = about 0.56 cup ("2.25/4 means 2.25/4 of 1 cup")
 - 187.5 g frozen veggies
 - 2 eggs + 1 cup egg whites ("3/3 cup")
-- 450 g ground beef
+- 450 g extra lean ground beef
 - A couple of potatoes
 - Taco Bell sauce + garlic aioli with every meal except the eggs
+- Estimate (2026-11-07): ~2,000 kcal and ~210 g protein before aioli.
 - Amounts are daily totals (confirmed 2026-11-07). How they split into meals not recorded.
 - Bread dropped because it hurt his stomach.
 - Garlic aioli: "Aioli is fine" (2026-11-07). Brand/ingredients unknown.
@@ -70,7 +71,7 @@ Tolerated (source in brackets):
 - potassium chloride, sodium benzoate [Taco Bell Hot sauce]
 - chicken breast, rice, frozen veggies, whole eggs, egg whites [staples]
 - garlic aioli ["Aioli is fine", 2026-11-07; brand/ingredients unknown]
-- ground beef, potatoes [eaten daily as of 2026-11-07; tolerance not stated explicitly]
+- ground beef, potatoes [eaten daily; assumed fine per his rule, 2026-11-07]
 
 Bothers:
 - yogurt, including lactose-free (cause unknown: not just lactose)
