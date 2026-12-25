@@ -50,11 +50,11 @@ def load_collector():
     namespace = fetch.__globals__
     namespace["rpc_request"] = rpc_request
 
-    def fetch_with_retry():
-        result = fetch()
+    def fetch_with_retry(*args, **kwargs):
+        result = fetch(*args, **kwargs)
         if result.get("usageStatusText") == "Codex limits unavailable":
             time.sleep(0.5)
-            result = fetch()
+            result = fetch(*args, **kwargs)
         if result.get("usageStatusText") == "Codex limits unavailable":
             result["retryAdvised"] = True
         return result
