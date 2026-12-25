@@ -9,6 +9,34 @@
           "verticalFormat": "h\nAP\nmm"
         }
       ],
+      "centerBegin": [],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "name": "Eastern",
+              "zone": "US/Eastern"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            }
+          ],
+          "id": "omarchy.elsewhen"
+        }
+      ],
       "left": [
         {
           "id": "pietrovos.workspaces"
@@ -37,6 +65,9 @@
           "id": "omarchy.network"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -46,38 +77,21 @@
           "id": "omarchy.power"
         }
       ],
-      "centerBegin": [],
-      "centerEnd": [
-        {
-          "id": "omarchy.elsewhen",
-          "cities": [
-            {
-              "name": "Eastern",
-              "zone": "US/Eastern"
-            },
-            {
-              "name": "London",
-              "zone": "Europe/London"
-            },
-            {
-              "name": "Dubai",
-              "zone": "Asia/Dubai"
-            },
-            {
-              "name": "Tokyo",
-              "zone": "Asia/Tokyo"
-            },
-            {
-              "name": "Los Angeles",
-              "zone": "America/Los_Angeles"
-            }
-          ]
-        }
-      ],
       "tray": []
     },
     "position": "top",
     "transparent": false
+  },
+  "cloneSourceRestores": [
+    "pietrovos.notifications",
+    "pietrovos.lock"
+  ],
+  "disabledPlugins": [
+    "omarchy.notifications",
+    "omarchy.lock"
+  ],
+  "dock": {
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
@@ -94,13 +108,5 @@
       "id": "pietrovos.theme-picker"
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.notifications",
-    "omarchy.lock"
-  ],
-  "cloneSourceRestores": [
-    "pietrovos.notifications",
-    "pietrovos.lock"
-  ]
+  "version": 1
 }
