@@ -5,5 +5,4 @@ node = "latest"
 "npm:@opencode/cli" = { version = "latest", postinstall = "cd \"$MISE_TOOL_INSTALL_PATH/node_modules/@opencode/cli\" && node postinstall.mjs" }
 
 [settings.upgrade]
-auto_prune = false
 

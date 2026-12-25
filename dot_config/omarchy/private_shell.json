@@ -1,17 +1,53 @@
 {
   "bar": {
-    "centerAnchor": "pietrovos.clock",
     "layout": {
       "center": [
-        {
-          "id": "omarchy.keyboard-layout"
-        },
         {
           "format": "h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "pietrovos.clock",
           "verticalFormat": "h\nAP\nmm"
+        }
+      ],
+      "left": [
+        {
+          "id": "pietrovos.workspaces"
         },
+        {
+          "id": "pietrovos.group-tabs"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.system-update"
+        },
+        {
+          "id": "pietrovos.agents"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "omarchy.power"
+        }
+      ],
+      "centerBegin": [],
+      "centerEnd": [
         {
           "id": "omarchy.elsewhen",
           "cities": [
@@ -38,42 +74,6 @@
           ]
         }
       ],
-      "left": [
-        {
-          "id": "pietrovos.workspaces"
-        },
-        {
-          "id": "pietrovos.group-tabs"
-        }
-      ],
-      "right": [
-        {
-          "id": "omarchy.system-update"
-        },
-        {
-          "id": "omarchy.tray"
-        },
-        {
-          "id": "pietrovos.agents"
-        },
-        {
-          "id": "omarchy.bluetooth"
-        },
-        {
-          "id": "omarchy.network"
-        },
-        {
-          "id": "omarchy.audio"
-        },
-        {
-          "id": "omarchy.monitor"
-        },
-        {
-          "id": "omarchy.power"
-        }
-      ],
-      "centerBegin": [],
-      "centerEnd": [],
       "tray": []
     },
     "position": "top",
